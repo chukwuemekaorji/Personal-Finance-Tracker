@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Finance Report</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    ...
+    <script src="../scripts.js"></script>
+</head>
+<body>
+    <h1>Personal Finance Report</h1>
+
+    <h2>Total Income: $1500.0</h2>
+    <h2>Total Expenses: $73.0</h2>
+
+    <script>
+        const financeData = {
+            categories: ["Bills", "Entertainment", "Food", "Transport"],
+            amounts: [50.0, 8.0, 12.5, 2.5]
+        };
+    </script>
+
+    <button id="sortBtn">Sort Categories by Amount</button>
+
+    <h3>Expenses by Category</h3>
+    <canvas id="categoryChart" width="400" height="200"></canvas>
+
+    <script src="../scripts.js"></script>
+
+</body>
+</html>
